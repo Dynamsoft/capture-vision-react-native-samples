@@ -50,14 +50,14 @@ npm install
 
 3. Prepare iOS
 
-You must install the necessary native frameworks from CocoaPods to run the application. In order to do this, the `pod install` command needs to be run as such:
+The sample uses React Native's Swift Package Manager integration (React Native 0.88+) and does not require CocoaPods. `npm install` / `yarn install` automatically applies the required dependency patches with `patch-package` and, on macOS, runs `npx react-native spm` to generate the Swift packages. If you skipped install scripts or need to refresh the packages, run:
 
 ```bash
 cd ios
-pod install
+npx react-native spm
 ```
 
-Open the **workspace** file `*.xcworkspace` (not `.xcodeproj`) from the `ios` directory in Xcode. Adjust *Provisioning* and *Signing* settings.
+Open `ScanDocument.xcodeproj` (not an `.xcworkspace`) from the `ios` directory in Xcode. Adjust *Provisioning* and *Signing* settings.
 
 4. Build and run
 

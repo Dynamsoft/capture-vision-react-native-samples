@@ -16,7 +16,7 @@ This repository contains multiple samples that demonstrate how to use the [Dynam
 
 ### How to build and run a sample
 
-Each sample folder contains its own `README.md` with the prerequisites, the exact commands to install dependencies, install CocoaPods, and build for Android and iOS. Open the folder of the sample you want to try and follow its README.
+Each sample folder contains its own `README.md` with the prerequisites, the exact commands to install dependencies, prepare the native projects, and build for Android and iOS. Open the folder of the sample you want to try and follow its README.
 
 > [!NOTE]
 >
@@ -38,11 +38,11 @@ npm install dynamsoft-capture-vision-react-native
 yarn add dynamsoft-capture-vision-react-native
 ```
 
-For iOS, install the native frameworks from CocoaPods:
+For iOS, the sample uses React Native's Swift Package Manager integration (React Native 0.88+), so CocoaPods is not required. After installing node modules, generate the Swift packages for the Xcode project:
 
 ```bash
 cd ios
-pod install
+npx react-native spm
 ```
 
 ### 2. Initialize the license
